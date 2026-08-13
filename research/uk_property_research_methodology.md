@@ -7,9 +7,9 @@ How UK property research is actually run: sourcing → screening → due diligen
 ## The Pipeline
 
 ```
-1,274 raw listings (Rightmove + auction portals)
+3,589 raw listings (PropertyData exports + Rightmove + auction portals)
     ↓ deduplication
-    721 unique properties
+    2,386 unique postcodes
     ↓ buy-box screening (tenure, type, price band, postcode)
      87 active analyses
     ↓ deep analysis (DUV, costs, refurb, refi exit)
@@ -25,7 +25,7 @@ How UK property research is actually run: sourcing → screening → due diligen
 | Rightmove | Active listings, sold house prices (comps) |
 | Auction portals | Guide prices, legal packs, auction dates |
 | HM Land Registry | Title, tenure, ownership history |
-| PropertyData | Screening only — never proof (haircut 10-15% if inflated) |
+| PropertyData | Screening only — never proof (haircut 10-15% if inflated). Exports: 2,504 unmodernised (Jun) + 350 auction (Jun) + 735 unmodernised (Aug) = 3,589 listings |
 | gov.uk | SDLT rates (additional property, post-Apr 2025) |
 | RICS / Homeward Legal / Checkatrade | Survey, legal, refurb cost evidence |
 
